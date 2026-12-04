@@ -1,3 +1,3 @@
-android/.gradle
+android/.gradle/
 android/app/build
 desktop/target
