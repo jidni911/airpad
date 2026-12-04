@@ -1,0 +1,7 @@
+com.example.airpad.app-pngs-0 E:\My personal project\airpad\android\app\build\generated\res\pngs\debug
+com.example.airpad.app-resValues-1 E:\My personal project\airpad\android\app\build\generated\res\resValues\debug
+com.example.airpad.app-packageDebugResources-2 E:\My personal project\airpad\android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.airpad.app-packageDebugResources-3 E:\My personal project\airpad\android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.airpad.app-debug-4 E:\My personal project\airpad\android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.airpad.app-debug-5 E:\My personal project\airpad\android\app\src\debug\res
+com.example.airpad.app-main-6 E:\My personal project\airpad\android\app\src\main\res
