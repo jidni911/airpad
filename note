@@ -1,0 +1,17 @@
+find logs
+
+adb logcat -c
+adb logcat -d -t 1500 > crash.txt
+FATAL EXCEPTION
+
+
+
+
+
+
+./gradlew clean
+./gradlew installDebug
+
+
+
+cargo run --release
