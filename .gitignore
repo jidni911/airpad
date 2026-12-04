@@ -1,3 +1,6 @@
+# Android
 android/.gradle/
-android/app/build
-desktop/target
+android/app/build/
+
+# Desktop (Rust)
+desktop/target/
